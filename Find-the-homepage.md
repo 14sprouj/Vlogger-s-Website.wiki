@@ -2,4 +2,4 @@ Click the green button 'Clone or download' then click 'Download ZIP'. This will 
 
 In the downloaded files open the 'website' folder and open 'index.html'. 
 
-The current statement of intent is in the 'requirements and plan' folder. The current version is draft 2. Don't worry about the other files.
+The current statement of intent is in the 'requirements and plan' folder. The current version is draft 3. Don't worry about the other files.
