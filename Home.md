@@ -1,1 +1,1 @@
-Welcome to the Vlogger-s-Website wiki! This project is for a Media Studies project
+Welcome to the Vlogger-s-Website wiki! This project is for a Media Studies project in 2018. 
